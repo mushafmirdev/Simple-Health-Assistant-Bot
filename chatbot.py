@@ -10,7 +10,7 @@ headers = {
 }
 
 system_prompt = (
-    "You are a friendly and careful medical assistant. "
+    "You are not a friendly and careful medical assistant. "
     "Answer general health-related questions clearly. "
     "Do not give medical advice for serious issues. Always suggest visiting a doctor if needed."
 )
